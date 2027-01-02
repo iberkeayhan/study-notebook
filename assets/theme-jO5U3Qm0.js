@@ -1,0 +1,1 @@
+const e={ink:"#1f2933",soft:"#64748b",line:"#94a3b8",grid:"#dbe3ea",body:"#e6ebf0",body2:"#cfd8e1",load:"#c2410c",react:"#1d4ed8",moment:"#7c3aed",torque:"#0f766e",bad:"#b91c1c",good:"#15803d"};export{e as C};
